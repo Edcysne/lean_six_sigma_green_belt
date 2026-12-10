@@ -1,0 +1,157 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36">
+  <diagram name="IPO vertical - Soldadura A-Pillar" id="ipo-a-pillar-v">
+    <mxGraphModel dx="3113" dy="2207" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1190" pageHeight="1588" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#1F3864;align=left;verticalAlign=middle;" value="IPO - Linha de soldadura do A-Pillar (modelo M da VW) · Benteler Automotive" vertex="1">
+          <mxGeometry height="28" width="740" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;fontFamily=Arial;fontSize=11;fontColor=#595959;align=left;verticalAlign=middle;" value="O presente documento possui como principal objetivo representar um fluxograma IPO (Inputs, Process, Outputs) da linha de soldadura do A-pillar na BENTELER&amp;nbsp;" vertex="1">
+          <mxGeometry height="18" width="800" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vertnote" parent="1" style="text;html=1;fontFamily=Arial;fontSize=10;fontStyle=2;fontColor=#8B1A1A;align=left;verticalAlign=middle;" value="&lt;b&gt;Versão de fluxo vertical:&lt;/b&gt; as 7 etapas do processo desenvolvem-se de cima para baixo; os X entram pela esquerda e os Y saem pela direita." vertex="1">
+          <mxGeometry height="16" width="1080" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="laneIn" parent="1" style="swimlane;horizontal=1;startSize=40;fontFamily=Arial;fontSize=14;fontStyle=1;html=1;whiteSpace=wrap;swimlaneFillColor=none;align=center;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="INPUTS  (X)" vertex="1">
+          <mxGeometry height="1222" width="360" x="40" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="in0" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Blanks (chapas metálicas cortadas) estampados&lt;br&gt;• Contentores / racks&lt;br&gt;• Empilhador&lt;br&gt;• Plano logístico JIT" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="in1" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Gabarito (jig)&lt;br&gt;• Grampos pneumáticos&lt;br&gt;• Sensores de presença&lt;br&gt;• Operador&lt;br&gt;" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="in2" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Programa do robô&lt;br&gt;• Corrente / tempo / força&lt;br&gt;• Ponta de soldadura&lt;br&gt;• Água de refrigeração&lt;br&gt;" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="in3" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Porcas e reforços&lt;br&gt;• Alimentador&lt;br&gt;• Pinça de soldadura&lt;br&gt;• Gás de proteção&lt;br&gt;" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="in4" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Gabarito de controlo&lt;br&gt;• Instrução de inspeção&lt;br&gt;• Operador&lt;br&gt;" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="in5" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Robô de descarga&lt;br&gt;• Paletes&lt;br&gt;• Embalagem&lt;br&gt;" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="in6" parent="laneIn" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Inputs&lt;/b&gt;&lt;br&gt;• Sinal do PLC&lt;br&gt;• Lista de reason codes&lt;br&gt;• Formação do classificador&lt;br&gt;• Classificação pelo operador / setter / production leader" vertex="1">
+          <mxGeometry height="150" width="336" x="12" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="laneP" parent="1" style="swimlane;horizontal=1;startSize=40;fontFamily=Arial;fontSize=14;fontStyle=1;html=1;whiteSpace=wrap;swimlaneFillColor=none;align=center;fillColor=#D5E8D4;strokeColor=#82B366;" value="PROCESSO" vertex="1">
+          <mxGeometry height="1222" width="300" x="400" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="st0" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;1. Abastecimento&amp;nbsp;&lt;/b&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;de blanks&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;Equipamentos&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;ABAST-01:&amp;nbsp;&lt;/code&gt;Posto de abastecimento (racks e contentores)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="st1" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;2. Carregamento e fixação no gabarito&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent; font-size: 11px;&quot;&gt;Equipamentos&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;GAB-01:&lt;/code&gt;&amp;nbsp;Gabarito de fixação (grampos pneumáticos e sensores de presença&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="st2" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;3. Soldadura por pontos (robô)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 11px;&quot;&gt;Equipamentos&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;ROB-SOLD-01&lt;/code&gt; e &lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;ROB-SOLD-02:&lt;/code&gt;&amp;nbsp;Robôs de soldadura por pontos (pinça e transformador integrados)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="118" width="250" x="25" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="st3" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;4. Soldadura de reforços e porcas&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent; font-size: 11px;&quot;&gt;Equipamentos&lt;/b&gt;&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;SOLD-PORCA-01:&lt;/code&gt;&amp;nbsp;Unidade de soldadura de porcas com alimentador vibratório&lt;b&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="st4" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;5. Inspeção&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent; font-size: 11px;&quot;&gt;Equipamentos&lt;/b&gt;&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;INSP-01:&lt;/code&gt;&amp;nbsp;Posto de inspeção com gabarito de controlo&lt;b&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="754" as="geometry" />
+        </mxCell>
+        <mxCell id="st5" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#82B366;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;6. Descarga e paletização&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent; font-size: 11px;&quot;&gt;Equipamentos&lt;/b&gt;&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;ROB-DESC-01:&lt;/code&gt;&amp;nbsp;Robô de descarga e paletização&lt;b&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="922" as="geometry" />
+        </mxCell>
+        <mxCell id="st6" parent="laneP" style="fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#F8CECC;strokeColor=#B85450;fontColor=#8B1A1A;" value="&lt;b&gt;7. Registo e classificação&lt;br&gt;da paragem&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="25" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="laneOut" parent="1" style="swimlane;horizontal=1;startSize=40;fontFamily=Arial;fontSize=14;fontStyle=1;html=1;whiteSpace=wrap;swimlaneFillColor=none;align=center;fillColor=#FFE6CC;strokeColor=#D79B00;" value="OUTPUTS  (Y)" vertex="1">
+          <mxGeometry height="1222" width="450" x="700" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="out0" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Peças disponíveis na linha&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Falta de material&lt;br&gt;• Peça danificada&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Equiapmentos&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;code class=&quot;bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Arial;&quot;&gt;•&amp;nbsp;&lt;/span&gt;ABAST-01:&amp;nbsp;&lt;/code&gt;Posto de abastecimento (racks e contentores)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="out1" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Peça posicionada e travada&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Falha de sensor&lt;br&gt;• Peça mal posicionada" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="out2" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Pontos de soldadura executados&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Falha do transformador&lt;br&gt;• Sobreaquecimento&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;•&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;Falha da pinça&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="out3" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Reforços e porcas fixados&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Encravamento do alimentador" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="out4" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Peça aprovada / rejeitada&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Paragem para retrabalho" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="out5" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#FFFFFF;strokeColor=#D79B00;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Peça embalada em palete&lt;br&gt;&lt;br&gt;&lt;b&gt;Paragens típicas&lt;/b&gt;&lt;br&gt;• Palete cheia" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="out6" parent="laneOut" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Outputs&lt;/b&gt;&lt;br&gt;• Causa classificada (reason code)&lt;br&gt;&lt;br&gt;&lt;b&gt;RISCO de medição&lt;/b&gt;&lt;br&gt;• RISCO: classificação incorreta; Pareto e Analyze enviesados" vertex="1">
+          <mxGeometry height="150" width="426" x="12" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in0" edge="1" parent="1" source="in0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out0" edge="1" parent="1" source="st0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl0" edge="1" parent="1" source="st0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in1" edge="1" parent="1" source="in1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out1" edge="1" parent="1" source="st1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl1" edge="1" parent="1" source="st1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in2" edge="1" parent="1" source="in2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out2" edge="1" parent="1" source="st2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl2" edge="1" parent="1" source="st2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in3" edge="1" parent="1" source="in3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out3" edge="1" parent="1" source="st3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl3" edge="1" parent="1" source="st3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in4" edge="1" parent="1" source="in4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out4" edge="1" parent="1" source="st4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl4" edge="1" parent="1" source="st4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in5" edge="1" parent="1" source="in5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6C8EBF;" target="st5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out5" edge="1" parent="1" source="st5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D79B00;" target="out5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fl5" edge="1" parent="1" source="st5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#82B366;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="st6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in6" edge="1" parent="1" source="in6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#B85450;" target="st6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_out6" edge="1" parent="1" source="st6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#B85450;" target="out6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ybox" parent="1" style="rounded=1;arcSize=6;fontFamily=Arial;fontSize=12;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#1F3864;fontColor=#FFFFFF;strokeColor=none;" value="&lt;b&gt;Y do projeto:&lt;/b&gt;  Tempo de paragem não planeada (min/dia)   |   Y secundários: nº de paragens · causa registada · disponibilidade · peças produzidas" vertex="1">
+          <mxGeometry height="42" width="1110" x="40" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="leg" parent="1" style="fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;arcSize=8;rounded=1;fillColor=#F5F5F5;strokeColor=#B3B3B3;fontSize=10;" value="&lt;b&gt;Legenda&lt;/b&gt;&lt;br&gt;Caixas a vermelho: etapa 7 não gera paragem, mas é onde nasce o erro de medição do projeto (objeto do estudo Kappa)&lt;br&gt;&lt;b&gt;Classificação dos X:&lt;/b&gt; C = controlável · P = procedimento · R = ruído&lt;br&gt;&lt;b&gt;C&lt;/b&gt; parâmetros de soldadura · intervalo de troca da ponta · programa do robô · plano de abastecimento · taxonomia de reason codes&lt;br&gt;&lt;b&gt;P&lt;/b&gt; instrução de trabalho · formação do classificador · regra de arranque de turno&lt;br&gt;&lt;b&gt;R&lt;/b&gt; variação dimensional do blank · temperatura ambiente · hora do turno · fornecedor do material&lt;br&gt;&lt;b&gt;X críticos&lt;/b&gt;&amp;nbsp;água de refrigeração ·&amp;nbsp;desgaste da ponta · disponibilidade de material · granularidade do input do PLC · fiabilidade da classificação" vertex="1">
+          <mxGeometry height="132" width="1110" x="40" y="1416" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
