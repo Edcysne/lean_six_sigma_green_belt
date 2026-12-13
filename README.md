@@ -1,4 +1,4 @@
-# Reducing Unplanned Downtime on a Spot-Welding Line - Six Sigma Green Belt
+# 🟢 Lean Six Sigma Green Belt - Reducing Unplanned Downtime on a Spot-Welding Line
 
 A Six Sigma **Green Belt** certification project, completed with **CLT Valuebased Services**,
 that applies the full **DMAIC** cycle (Define → Measure → Analyze → Improve → Control) to
